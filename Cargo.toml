@@ -1,0 +1,7 @@
+[workspace]
+members = [
+    "crates/moniku-core",
+    "crates/moniku-python",
+    "crates/moniku-cli",
+]
+resolver = "2"

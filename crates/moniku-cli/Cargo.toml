@@ -1,0 +1,12 @@
+[package]
+name = "moniku-cli"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "moniku"
+path = "src/main.rs"
+
+[dependencies]
+moniku-core = { path = "../moniku-core" }
+clap = { version = "4", features = ["derive"] }
